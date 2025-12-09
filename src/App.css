@@ -1,0 +1,76 @@
+/* Background: Soft gradient with glass feel */
+.file-upload {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: radial-gradient(circle at top right, #6e00ff, #1b0536 60%);
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Glassmorphism card */
+.upload-container {
+  width: 360px;
+  padding: 32px 24px;
+  border-radius: 20px;
+  text-align: center;
+  backdrop-filter: blur(18px);
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.3);
+  animation: fadeUp 0.6s ease;
+}
+
+/* Upload icon */
+.upload-icon img {
+  width: 110px;
+  filter: drop-shadow(0px 0px 10px rgba(255, 255, 255, 0.5));
+}
+
+.upload-icon {
+  color: #e3daff;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* File input styled as button */
+ .file-input {
+  width: 220px;      
+  margin: 0 auto;     
+  border-radius: 10px;
+ background: linear-gradient(90deg, #7f5bff, #22d1ee);
+  padding: 8px;
+  cursor: pointer;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  font-size: 14px;
+}
+
+/* Hover glow */
+.file-input:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 22px rgba(127, 91, 255, 0.45);
+}
+
+/* Button active press */
+.file-input:active {
+  transform: translateY(1px);
+}
+
+/* Remove browser defaults */
+input[type="file"] {
+  outline: none;
+}
+
+/* Fade Anim */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
